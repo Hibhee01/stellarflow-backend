@@ -3,6 +3,8 @@ import asyncio
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 import redis.asyncio as redis
 
+import utils.transport
+import utils.session
 app = FastAPI()
 redis_client = redis.Redis(host='localhost', port=6379, decode_responses=True)
 
